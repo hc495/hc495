@@ -1,4 +1,4 @@
-Working on (NN / LLM) $\times$ (Analysis / Interpretability) at RIKEN. Refer to https://www.hakaze-c.com/.
+Working on (NN, LLM) $\times$ (Analysis, Interpretability) at RIKEN. Refer to https://www.hakaze-c.com/.
 
 ## List of Official Code Implementations of Original Papers
 
